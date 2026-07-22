@@ -11,7 +11,13 @@ project_root/
 │    │   └── linear_regression_model.pkl
 │    └──dataingestion/
 │        └── dataset.zip
-│
+├── data/
+│    ├──processed_data/
+│    │   └── processed_data.csv
+│    ├──rawdata/
+│    |   └── studentsperformance.csv
+     ├──transformed/
+│        └── transformed_data.csv
 ├── src/
 │   ├── __init__.py
 │   │
@@ -19,12 +25,15 @@ project_root/
 │   │   ├── __init__.py
 │   │   ├── dataingestion.py
 │   │   ├── datapreprocessing.py
+│   │   └── datatransformation.py
 │   │   └── modeltraining.py
+         
 │   │
 │   ├── pipelines/
 │   │   ├── __init__.py
 │   │   ├── dataingestionpipeline.py
 │   │   ├── datapreprocessingpipeline.py
+│   │   ├── datatransformationpipeline.py
 │   │   └── modeltrainingpipeline.py
 │   │
 │   └── utils/
@@ -37,9 +46,14 @@ project_root/
 │   ├── app.py
 │   └── templates/
 │       └── index.html
+├── trash/
+│   ├──test.ipynb
 │
+├── README.md
 ├── setup.py
 └── requirements.txt
+└── templates.py
+
 ```
 
 # Student Performance Analysis and Prediction
