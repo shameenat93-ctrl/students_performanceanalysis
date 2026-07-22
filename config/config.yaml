@@ -1,0 +1,26 @@
+artifacts_root: artifacts
+
+data_ingestion:
+  root_dir: artifacts/data_ingestion
+
+  dataset_name: spscientist/students-performance-in-exams
+
+  local_data_file: artifacts/data_ingestion/dataset.zip
+
+  unzip_dir: data/rawdata
+
+data_preprocessing:
+  raw_data: data/rawdata/StudentsPerformance.csv
+  processed_path: data/processed
+  
+data_transformation:
+  processed_data: data/processed/processed_data.csv
+  transformed_Path: data/transformed
+  preprocessor_object_path: artifacts/preprocessor
+
+model_training: 
+  transformed_data: data/transformed/transformed_data.csv
+  model_path: artifacts/models 
+  
+  
+   

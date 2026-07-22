@@ -5,6 +5,7 @@ matplotlib
 seaborn
 flask
 pyyaml
+kaggle
 joblib
 xgboost
 catboost
